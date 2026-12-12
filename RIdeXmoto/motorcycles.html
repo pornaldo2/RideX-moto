@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="RideX Motorental motorcycle rental website demo.">
+    <title>Motorcycles | RideX Motorental</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+    <h1>RideX Motorental</h1>
+    <nav aria-label="Main navigation">
+        <a href="index.html">Home</a>
+        <a href="about.html">About Us</a>
+        <a class="active" href="motorcycles.html" aria-current="page">Motorcycles</a>
+        <a href="booking.html">Booking</a>
+        <a href="bookings.html">Bookings</a>
+        <a href="contact.html">Contact</a>
+    </nav>
+</header>
+
+<main class="page-content">
+    <h2 class="center">Available Motorcycles</h2>
+    <p class="center">Choose a motorcycle or search by its name.</p>
+    <form class="search-form" id="search-form">
+        <label for="search">Search Motorcycle</label>
+        <input type="search" id="search" placeholder="Example: Yamaha">
+        <button type="submit">Search</button>
+        <a class="clear-search" href="motorcycles.html">Show All</a>
+    </form>
+    <div class="product-container" id="product-container">
+        <div class="product-card" data-name="yamaha nmax">
+            <div class="bike-icon" aria-hidden="true">🏍️</div>
+            <h3>Yamaha NMAX</h3>
+            <p class="price">₱800 / day</p>
+            <p>Comfortable for everyday rides and longer trips.</p>
+            <a href="booking.html?motorcycle=Yamaha%20NMAX" class="button">Rent Now</a>
+        </div>
+        <div class="product-card" data-name="honda click">
+            <div class="bike-icon" aria-hidden="true">🛵</div>
+            <h3>Honda Click</h3>
+            <p class="price">₱600 / day</p>
+            <p>Light and practical for city travel.</p>
+            <a href="booking.html?motorcycle=Honda%20Click" class="button">Rent Now</a>
+        </div>
+        <div class="product-card" data-name="suzuki raider">
+            <div class="bike-icon" aria-hidden="true">🏍️</div>
+            <h3>Suzuki Raider</h3>
+            <p class="price">₱700 / day</p>
+            <p>A compact motorcycle for daily use.</p>
+            <a href="booking.html?motorcycle=Suzuki%20Raider" class="button">Rent Now</a>
+        </div>
+    </div>
+    <p class="no-results" id="no-results" hidden>No motorcycles matched your search.</p>
+</main>
+<script src="motorcycles.js"></script>
+<footer>© 2026 RideX Motorental</footer>
+</body>
+</html>
